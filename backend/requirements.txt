@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+opencv-python
+pydantic
+requests
+torch
+torchvision
+torchaudio
+segment-anything @ git+https://github.com/facebookresearch/segment-anything.git
+numpy<2
